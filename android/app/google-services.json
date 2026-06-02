@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "959900810236",
+    "project_id": "occasionhub-26e7b",
+    "storage_bucket": "occasionhub-26e7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959900810236:android:7a71faa739bb30c2d85079",
+        "android_client_info": {
+          "package_name": "com.example.occasionhub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959900810236-qks4kn9r0hba6lighgf4hkmmfjm8hjh5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx_I4LmYc2t2bSSJQmuFzBbrRFqrZbwEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959900810236-qks4kn9r0hba6lighgf4hkmmfjm8hjh5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
